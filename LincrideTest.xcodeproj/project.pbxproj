@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		686DAC873F7D289C295367FF /* Pods_LincrideTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 35A045C27E30BBCC222DE6AA /* Pods_LincrideTest.framework */; };
+		E9580D77FFF0AB4A2EB29F5E /* Pods_LincrideTest_LincrideTestUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 0168571DA0C15BDDDE63D000 /* Pods_LincrideTest_LincrideTestUITests.framework */; };
+		EDA7D5192E49631100AD6A84 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = EDA7D5182E49630B00AD6A84 /* README.md */; };
+		F985FA80396FCF4B04C75E2F /* Pods_LincrideTestTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DF7385EE1E9790ECFEA3836D /* Pods_LincrideTestTests.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		ED5875DD2E495250006E0666 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,9 +31,19 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0168571DA0C15BDDDE63D000 /* Pods_LincrideTest_LincrideTestUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_LincrideTest_LincrideTestUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		2B535DF6256AE86155B89759 /* Pods-LincrideTest-LincrideTestUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LincrideTest-LincrideTestUITests.release.xcconfig"; path = "Target Support Files/Pods-LincrideTest-LincrideTestUITests/Pods-LincrideTest-LincrideTestUITests.release.xcconfig"; sourceTree = "<group>"; };
+		35A045C27E30BBCC222DE6AA /* Pods_LincrideTest.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_LincrideTest.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		7BDDCBEAF1820562F4BD0A35 /* Pods-LincrideTestTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LincrideTestTests.debug.xcconfig"; path = "Target Support Files/Pods-LincrideTestTests/Pods-LincrideTestTests.debug.xcconfig"; sourceTree = "<group>"; };
+		814F73EFC274C846C79FECA6 /* Pods-LincrideTest-LincrideTestUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LincrideTest-LincrideTestUITests.debug.xcconfig"; path = "Target Support Files/Pods-LincrideTest-LincrideTestUITests/Pods-LincrideTest-LincrideTestUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		B429071B9ACECA00E4B659C5 /* Pods-LincrideTest.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LincrideTest.debug.xcconfig"; path = "Target Support Files/Pods-LincrideTest/Pods-LincrideTest.debug.xcconfig"; sourceTree = "<group>"; };
+		C0F52517EAFEC43B7C6ECBE0 /* Pods-LincrideTestTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LincrideTestTests.release.xcconfig"; path = "Target Support Files/Pods-LincrideTestTests/Pods-LincrideTestTests.release.xcconfig"; sourceTree = "<group>"; };
+		DF7385EE1E9790ECFEA3836D /* Pods_LincrideTestTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_LincrideTestTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E46BA8AC5E4ADD9BE079C210 /* Pods-LincrideTest.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LincrideTest.release.xcconfig"; path = "Target Support Files/Pods-LincrideTest/Pods-LincrideTest.release.xcconfig"; sourceTree = "<group>"; };
 		ED5875C62E49524E006E0666 /* LincrideTest.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LincrideTest.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ED5875DC2E495250006E0666 /* LincrideTestTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LincrideTestTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		ED5875E62E495250006E0666 /* LincrideTestUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LincrideTestUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDA7D5182E49630B00AD6A84 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -65,6 +82,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				686DAC873F7D289C295367FF /* Pods_LincrideTest.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,6 +90,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F985FA80396FCF4B04C75E2F /* Pods_LincrideTestTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,19 +98,46 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E9580D77FFF0AB4A2EB29F5E /* Pods_LincrideTest_LincrideTestUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		3BFF6387FCC9588307BDF724 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				35A045C27E30BBCC222DE6AA /* Pods_LincrideTest.framework */,
+				0168571DA0C15BDDDE63D000 /* Pods_LincrideTest_LincrideTestUITests.framework */,
+				DF7385EE1E9790ECFEA3836D /* Pods_LincrideTestTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		805B26BD79D38CCBD3049861 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				B429071B9ACECA00E4B659C5 /* Pods-LincrideTest.debug.xcconfig */,
+				E46BA8AC5E4ADD9BE079C210 /* Pods-LincrideTest.release.xcconfig */,
+				814F73EFC274C846C79FECA6 /* Pods-LincrideTest-LincrideTestUITests.debug.xcconfig */,
+				2B535DF6256AE86155B89759 /* Pods-LincrideTest-LincrideTestUITests.release.xcconfig */,
+				7BDDCBEAF1820562F4BD0A35 /* Pods-LincrideTestTests.debug.xcconfig */,
+				C0F52517EAFEC43B7C6ECBE0 /* Pods-LincrideTestTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		ED5875BD2E49524E006E0666 = {
 			isa = PBXGroup;
 			children = (
+				EDA7D5182E49630B00AD6A84 /* README.md */,
 				ED5875C82E49524E006E0666 /* LincrideTest */,
 				ED5875DF2E495250006E0666 /* LincrideTestTests */,
 				ED5875E92E495250006E0666 /* LincrideTestUITests */,
 				ED5875C72E49524E006E0666 /* Products */,
+				805B26BD79D38CCBD3049861 /* Pods */,
+				3BFF6387FCC9588307BDF724 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -112,9 +158,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = ED5875EF2E495250006E0666 /* Build configuration list for PBXNativeTarget "LincrideTest" */;
 			buildPhases = (
+				949C9959B366C3D15953C8A6 /* [CP] Check Pods Manifest.lock */,
 				ED5875C22E49524E006E0666 /* Sources */,
 				ED5875C32E49524E006E0666 /* Frameworks */,
 				ED5875C42E49524E006E0666 /* Resources */,
+				57A17CB8CB54C97E7F4B94A0 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -124,8 +172,6 @@
 				ED5875C82E49524E006E0666 /* LincrideTest */,
 			);
 			name = LincrideTest;
-			packageProductDependencies = (
-			);
 			productName = LincrideTest;
 			productReference = ED5875C62E49524E006E0666 /* LincrideTest.app */;
 			productType = "com.apple.product-type.application";
@@ -134,6 +180,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = ED5875F42E495250006E0666 /* Build configuration list for PBXNativeTarget "LincrideTestTests" */;
 			buildPhases = (
+				DAE67CA9B0EC1A28ADAD6306 /* [CP] Check Pods Manifest.lock */,
 				ED5875D82E495250006E0666 /* Sources */,
 				ED5875D92E495250006E0666 /* Frameworks */,
 				ED5875DA2E495250006E0666 /* Resources */,
@@ -147,8 +194,6 @@
 				ED5875DF2E495250006E0666 /* LincrideTestTests */,
 			);
 			name = LincrideTestTests;
-			packageProductDependencies = (
-			);
 			productName = LincrideTestTests;
 			productReference = ED5875DC2E495250006E0666 /* LincrideTestTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -157,9 +202,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = ED5875F72E495250006E0666 /* Build configuration list for PBXNativeTarget "LincrideTestUITests" */;
 			buildPhases = (
+				1A05D96C15800EB2BB85C96E /* [CP] Check Pods Manifest.lock */,
 				ED5875E22E495250006E0666 /* Sources */,
 				ED5875E32E495250006E0666 /* Frameworks */,
 				ED5875E42E495250006E0666 /* Resources */,
+				386BB6CBE4485D5D333C1B67 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -170,8 +217,6 @@
 				ED5875E92E495250006E0666 /* LincrideTestUITests */,
 			);
 			name = LincrideTestUITests;
-			packageProductDependencies = (
-			);
 			productName = LincrideTestUITests;
 			productReference = ED5875E62E495250006E0666 /* LincrideTestUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -208,6 +253,8 @@
 			);
 			mainGroup = ED5875BD2E49524E006E0666;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = ED5875C72E49524E006E0666 /* Products */;
 			projectDirPath = "";
@@ -225,6 +272,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EDA7D5192E49631100AD6A84 /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +291,109 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1A05D96C15800EB2BB85C96E /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-LincrideTest-LincrideTestUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		386BB6CBE4485D5D333C1B67 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LincrideTest-LincrideTestUITests/Pods-LincrideTest-LincrideTestUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LincrideTest-LincrideTestUITests/Pods-LincrideTest-LincrideTestUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-LincrideTest-LincrideTestUITests/Pods-LincrideTest-LincrideTestUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		57A17CB8CB54C97E7F4B94A0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LincrideTest/Pods-LincrideTest-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LincrideTest/Pods-LincrideTest-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-LincrideTest/Pods-LincrideTest-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		949C9959B366C3D15953C8A6 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-LincrideTest-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DAE67CA9B0EC1A28ADAD6306 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-LincrideTestTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		ED5875C22E49524E006E0666 /* Sources */ = {
@@ -284,12 +435,14 @@
 /* Begin XCBuildConfiguration section */
 		ED5875F02E495250006E0666 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B429071B9ACECA00E4B659C5 /* Pods-LincrideTest.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = UQUGQ94G5M;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = LincrideTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -312,12 +465,14 @@
 		};
 		ED5875F12E495250006E0666 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = E46BA8AC5E4ADD9BE079C210 /* Pods-LincrideTest.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = UQUGQ94G5M;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = LincrideTest/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -459,6 +614,7 @@
 		};
 		ED5875F52E495250006E0666 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7BDDCBEAF1820562F4BD0A35 /* Pods-LincrideTestTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -478,6 +634,7 @@
 		};
 		ED5875F62E495250006E0666 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C0F52517EAFEC43B7C6ECBE0 /* Pods-LincrideTestTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -497,6 +654,7 @@
 		};
 		ED5875F82E495250006E0666 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 814F73EFC274C846C79FECA6 /* Pods-LincrideTest-LincrideTestUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -514,6 +672,7 @@
 		};
 		ED5875F92E495250006E0666 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2B535DF6256AE86155B89759 /* Pods-LincrideTest-LincrideTestUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;

@@ -2,9 +2,8 @@
 // FavoritePlacesViewController.swift
 // MyPlaces
 
-//  Created by Emmanuel Omokagbo on 2/27/25
-//  Copyright © 2025 Emmanuel Omokagbo. All rights reserved.
-
+//  Created by Bakare Waris on 10/08/2025.
+//
 
 import UIKit
 

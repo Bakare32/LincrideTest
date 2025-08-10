@@ -1,0 +1,6 @@
+framework module Pods_LincrideTestTests {
+  umbrella header "Pods-LincrideTestTests-umbrella.h"
+
+  export *
+  module * { export * }
+}
